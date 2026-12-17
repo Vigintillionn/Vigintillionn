@@ -1,62 +1,33 @@
-# Heya! 👋 I'm Yarne
-
-I'm a Computer Science student and open-source developer. I specialize in transforming complex technical challenges into efficient, scalable software, with a strong passion for systems programming and functional paradigms. 
-
-Currently, I'm focusing heavily on **Rust** and **Haskell**, alongside growing my recent open-source projects.
-
-* 🔭 **Currently working on:** [niri-sidebar](https://github.com/Vigintillionn/niri-sidebar)
-* 🌱 **Currently exploring:** Compilers, cybersecurity, and low-level systems architecture.
-* 📫 **Reach me:** Discord (`.vigintillion`) or Instagram (`@uibyvig`).
-
-***"One day we can look back at where we started and be amazed by how far we've come."*** - Technoblade
-
----
-
-## 🛠️ Technologies
-I have experience across the full stack, but here are the tools and languages I reach for most frequently and have used to build production-ready applications.
-
-### Languages
-
-![](https://img.shields.io/badge/Rust-Language-red?style=flat&logo=rust&logoColor=white)
-![](https://img.shields.io/badge/Haskell-Language-red?style=flat&logo=haskell&logoColor=white)
-![](https://img.shields.io/badge/TypeScript-Language-red?style=flat&logo=typescript&logoColor=white)
-![](https://img.shields.io/badge/Golang-Language-red?style=flat&logo=go&logoColor=white)
-![](https://img.shields.io/badge/C++-Language-red?style=flat&logo=cplusplus&logoColor=white)
-![](https://img.shields.io/badge/Python-Language-red?style=flat&logo=python&logoColor=white)
-![](https://img.shields.io/badge/Java-Language-red?style=flat&logo=java&logoColor=white)
-![](https://img.shields.io/badge/PHP-Language-red?style=flat&logo=php&logoColor=white)
-
-### Frameworks & Ecosystems
-
-![](https://img.shields.io/badge/Tauri-Framework-orange?style=flat&logo=tauri&logoColor=white)
-![](https://img.shields.io/badge/Node.js-Framework-orange?style=flat&logo=node.js&logoColor=white)
-![](https://img.shields.io/badge/React_&_Next.js-Framework-orange?style=flat&logo=react&logoColor=white)
-![](https://img.shields.io/badge/Docker-Software-seagreen?style=flat&logo=docker&logoColor=white)
-![](https://img.shields.io/badge/PostgreSQL-SQL-yellow?style=flat&logo=postgresql&logoColor=white)
-![](https://img.shields.io/badge/GraphQL-Language-red?style=flat&logo=graphql&logoColor=white)
-
----
-
-## 🚀 Featured Work
-
-* **[niri-sidebar](https://github.com/Vigintillionn/niri-sidebar)**
-  *A CLI utility written in Rust to seamlessly manage and dock floating windows into a sidebar for the Niri Wayland compositor.*
-  > ⭐ Gained 81 GitHub stars in its first week.
-
-* **[Readable Numbers](https://www.npmjs.com/package/readable-numbers)**
-  *An npm package to format large numbers (e.g., 10000000) into human-readable strings (e.g., 10M).*
-
-* **[Topaz RPG](https://topazrpg.xyz)**
-  *A web platform for a custom RPG Discord bot, built with React, TailwindCSS, and TypeScript.*
-
----
-
-## 📝 Technical Writing
-I regularly write deep-dives into computer science theory, systems programming, and real-world applications at **[blog.yarne.me](https://blog.yarne.me/)**. 
-
-* **[Why N Matters](https://blog.yarne.me/posts/timecomplexity/)**
-  *A breakdown of why a contiguous `Vec` can outperform a `HashMap` in real-world scenarios, inspired by a PR on my open-source project.*
-* **[Stop Fearing the Monad](https://blog.yarne.me/posts/monads/)**
-  *Demystifying Monads and complex functional programming concepts for everyday developers.*
-* **[Coverage Checkers](https://blog.yarne.me/posts/exhaustiveness/)**
-  *An introduction into Luc Maranget’s constructor-matrix algorithm, used in compilers to check for exhaustiveness.*
+## I'm Yarne
+ 
+MSc Computer Science student at **KU Leuven**, working at the bottom of the stack: compilers, programming languages, and the systems they run on. I'm particularly interested in **type systems and program verification**, **secure compilation**, and **hardware capabilities (CHERI)** as a foundation for safer low-level software. I plan to pursue a PhD in this area after my master's.
+ 
+[Website](https://yarne.me) · [Blog](https://yarne.me/blog) · [LinkedIn](https://www.linkedin.com/in/yarne-ramakers/) · [Contact](https://yarne.me/contact)
+ 
+### Highlights
+ 
+- **Security research.** Found and reported [CVE-2026-124906](https://www.cve.org/CVERecord?id=CVE-2026-124906), a heap use-after-free in Firefox's WebRender IPC layer reachable from web content ([MFSA 2026-125](https://www.mozilla.org/security/advisories/mfsa2026-125/), fixed in Firefox 160 / ESR 153.7). [Write-up →](https://yarne.me/blog/firefox-uaf)
+- **Rust compiler.** Fixed a misleading diagnostic in rustc's pattern checking: constants of non-structural types (e.g. `TypeId`) used in patterns now report the correct error instead of a pointer error ([rust-lang/rust#166839](https://github.com/rust-lang/rust/pull/166839), fixes [#166630](https://github.com/rust-lang/rust/issues/166630)).
+- **Vig** *(in development, source to be released)*. A pure functional language in which types are sets, with refinement checking discharged to Z3. Includes inductive lemma proving and termination checking; implemented as a ~15k-line nanopass compiler in Rust. [Design notes →](https://yarne.me/blog/vig-revisited)
+ 
+### Selected projects
+ 
+| Project | Description | Stack |
+|---|---|---|
+| [hart](https://github.com/Vigintillionn/hart) | Desktop IDE and time-travel debugger for RV32IM assembly, backed by a RISC-V emulator that uses GADTs to rule out invalid machine states at compile time. | Haskell, Tauri, Svelte |
+| [nodrama](https://github.com/Vigintillionn/nodrama) | Compiler from DRAMA, the decimal teaching assembly used at KU Leuven, to native RV64IM Linux executables, emulating its 10-digit ten's-complement machine on RISC-V. | OCaml, C, RISC-V |
+| [niri-sidebar](https://github.com/Vigintillionn/niri-sidebar) | Sidebar window manager for the Niri Wayland compositor; earned 100+ stars in its first week. | Rust |
+| [lambda-repl](https://github.com/Vigintillionn/lambda-repl) | Untyped λ-calculus interpreter with hand-written monadic parser combinators and small-step semantics. | Haskell |
+| [Tabiya](https://tabiyachess.app) | Web app for building, sharing and drilling chess opening repertoires as interactive trees, with in-browser Stockfish analysis. *(closed source)* | SvelteKit, Rust |
+ 
+### Writing
+ 
+- [How a Haskell slide deck found a use-after-free in Firefox](https://yarne.me/blog/firefox-uaf)
+- [Vig revisited: SMT-verified set types](https://yarne.me/blog/vig-revisited)
+- [Building a bulletproof emulator in Haskell with GADTs](https://yarne.me/blog/gadts)
+- [Rust Quirks 1: From lifetimes to ghosts](https://yarne.me/blog/ghostcells)
+- [Stop using regex, build parsers instead](https://yarne.me/blog/parsers)
+ 
+### Tools
+ 
+Rust · Haskell · OCaml · C · LLVM · RISC-V · Linux
